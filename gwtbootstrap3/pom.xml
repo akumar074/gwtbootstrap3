@@ -3,9 +3,9 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>org.gwtbootstrap3</groupId>
-        <artifactId>gwtbootstrap3-parent</artifactId>
-        <version>1.0.2-SNAPSHOT</version>
+      <groupId>org.gwtbootstrap3</groupId>
+      <artifactId>gwtbootstrap3-parent</artifactId>
+      <version>1.0.2</version>
     </parent>
 
     <artifactId>gwtbootstrap3</artifactId>
